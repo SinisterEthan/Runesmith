@@ -68,13 +68,3 @@ The mod must be installed on the server and on every client.
 ## Config
 
 `BepInEx/config/OblitusEs.ArmorSet.cfg`. Armor values, set bonus numbers and a few look settings (texture tint, sheen, glow of the Mýrvörðr guck, cloth reach) can be changed there. Gameplay values are synced from the server.
-
-## Good to know
-
-- The mod fits each piece to the body before it is worn. The package ships with these fits already made (the `cache` folder), and the pieces you carry are fitted while the loading screen is still up, so putting armor on does not stall the game. By default every other piece of the mod is fitted at login as well (setting "Fit all pieces at login", section Performance; about 3-6 s longer loading), so no piece pauses the game when it is crafted, picked up or put on. With that setting off, only carried pieces are fitted at login and a piece you get later is fitted when it comes into your inventory (one short hitch). If the `cache` folder is deleted, the fits are made again once (several seconds per piece) and saved.
-- The download is fairly large (about 160 MB) because of the models, textures and the ready-made fits.
-- Works alongside DualWeapons, PersonalProgression, Eitrbound and Path of Valheiman.
-
-## Credits
-
-Models generated with Meshy and Tripo from OblitusEs' designs, then fitted, rigged and textured for Valheim.
